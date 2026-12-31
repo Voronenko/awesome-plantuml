@@ -60,3 +60,7 @@ https://github.com/tupadr3/plantuml-icon-font-sprites
 
 Cloudinsight PlantUML sprites
 https://github.com/rabelenda/cicon-plantuml-sprites
+
+## Online Editors & Converters
+
+- [DiagramPreview PlantUML Preview & Converter](https://diagrampreview.com/en/plantuml-preview) - Online PlantUML editor with 2x/3x transparent PNG & SVG export, plus browser-local [PlantUML to Mermaid](https://diagrampreview.com/en/plantuml-to-mermaid) and [batch migration](https://diagrampreview.com/en/batch-converter) tools.
